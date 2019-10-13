@@ -51,4 +51,48 @@ Method injection
 
 ## Turbocharged: Writing high-performance C# and .NET Code
 
-Steve Gordon [Blog](https://stevejgordon.co.uk) [Twitter](twitter.com/@stevejgordon)
+Steve Gordon [Blog](https://stevejgordon.co.uk) [Twitter](https://twitter.com/@stevejgordon)
+
+Memory allocation
+* Fast to allocate
+* Slow to GC
+* Reduce memory allocation
+
+Performance
+* Is contextual - is it 'fast enough'?
+* vs maintainability
+* vs readability
+
+Optimisation cycle
+* Measure - whole application looking for hot paths.
+* Optimise - just do a small bit.
+* Measure - check the optimisation.
+* cycle again...
+
+Measurement
+* Visual Studio Diagnostic tools (but only measure in debug mode).
+* [Benchmark](https://benchmarkdotnet.org) - used by Microsoft.
+
+Span<T>
+* provides view of memory - no allocation.
+* e.g. Slice method
+    * vary fast - constant time operation.
+    * does not move things - just gives view of that slice.
+
+Memory<T>
+* Can live on heap.
+
+ArrayPool
+* [Adam Sitnik blog post](https://adamsitnik.com/Array-Pool/)
+
+System.IO.Pipelines
+* Used by Microsoft to improve Kestrel web server performance.
+* Reader and Writer
+* Sequence
+
+ASP.NET Core 3.0 JSON APIs
+* Used instead of Newtonsoft now.
+
+Books
+* Pro.NET Memory Management
+* Pro.NET Benchmarking
