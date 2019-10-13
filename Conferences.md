@@ -6,3 +6,7 @@
 
 Sana Sarjahani [LinkedIn](https://uk.linkedin.com/in/sanasarjahani)
 
+## Building single page applications with ASP.NET Core 3.0 and Blazor
+
+Marco De Sanctis [Twitter](@crad77)
+
