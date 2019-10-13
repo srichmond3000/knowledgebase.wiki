@@ -1,1 +1,0 @@
-Place to keep notes about conferences and meetups.
