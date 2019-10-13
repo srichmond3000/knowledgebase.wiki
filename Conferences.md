@@ -37,5 +37,18 @@ Migrating client-side Blazor app to be a server-side app:
 * Add relevant dependencies in Startup.cs
 * In appropriate place insert the client-side blazor app
 
+***
 
+## Dependency injection in ASP.NET Core. Why and How?
 
+Don Wibier [Blog](https://community.devexpress.com/Blogs/donw/) [Twitter](https://twitter.com/@donwibier)
+
+Method injection
+* Decorate injected parameter with [FromServices]
+* Useful for expensive services that might not be used at run time.
+
+***
+
+## Turbocharged: Writing high-performance C# and .NET Code
+
+Steve Gordon [Blog](https://stevejgordon.co.uk) [Twitter](twitter.com/@stevejgordon)
