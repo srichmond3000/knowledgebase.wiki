@@ -10,6 +10,8 @@ Sana Sarjahani [LinkedIn](https://uk.linkedin.com/in/sanasarjahani)
 
 Marco De Sanctis [Twitter](https://twitter.com/search?q=%40crad77&src=typd&lang=en)
 
+[Code](https://github.com/cradle77/BlazorMvvm)
+
 Using MVVM for Blazor, including use of INotifyPropertyChanged on ViewModels.
 
 Dependency injection - consider lifetimes to maintain state between page loads (transient vs scoped).
@@ -17,5 +19,18 @@ Dependency injection - consider lifetimes to maintain state between page loads (
 Binding controls to event handlers
 * bind
 * bind-value
-* bind-value:  <event name
+* bind-value:  &lt;event name&gt;
+
+Lists - use @key attribute so Blazor can distinguish list items.
+
+Can run any NetStandard 2 code on client-side, e.g. [Polly](https://github.com/App-vNext/Polly) for retries, etc.
+
+IDisposable - implement to clean up, e.g. when DOM has been modified by Javascript.
+
+Migrating client-side Blazor app to be a server-side app:
+* Add references to server-side project for client-side project.
+* Add relevant dependencies in Startup.cs
+* In appropriate place insert the client-side blazor app
+
+
 
