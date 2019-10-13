@@ -2,9 +2,14 @@
 
 13/10/19. Microsoft UK, Thames Valley Park, Reading. RG6 1WG
 
+***
+
+
 ## Severless Architectural Patterns and Best Practices
 
 Sana Sarjahani [LinkedIn](https://uk.linkedin.com/in/sanasarjahani)
+
+***
 
 ## Building single page applications with ASP.NET Core 3.0 and Blazor
 
