@@ -96,3 +96,18 @@ ASP.NET Core 3.0 JSON APIs
 Books
 * Pro.NET Memory Management
 * Pro.NET Benchmarking
+
+***
+
+## Functional C#
+
+Simon J Painter. [Code](https://github.com/madSimonJ/FunctionalCSharp) [Twitter](https://twitter.com/@madSimonJ)
+[Web](https://www.thecodepainter.co.uk/index)
+
+Currying is possible in C#, but awkward.
+
+Nuget - LanguageExt.
+
+Resources:
+* Book - Functional Programming in C# by Enrico Buonono.
+* Video - Funtional C# by Kathleen Dollard.
